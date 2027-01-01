@@ -10,6 +10,7 @@ const rows = Math.floor(board.clientHeight / blockHeight)
 //     block.classList.add("block");
 //     board.appendChild(block);
 // }
+
 // total blocks: any number rows *cols
 // ex: 4*3 =12
 // for every i or block to find postion we calcute :
@@ -35,6 +36,11 @@ const rows = Math.floor(board.clientHeight / blockHeight)
 
 for (let row = 0; row < rows; row++) {
     for (let col = 0; col < cols; col++) {
-
+    const block = document.createElement("div");
+    block.classList.add("block");
+    board.appendChild(block);
     }
 }
+
+// block.dataset.row = row;
+// block.dataset.col = col;
